@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBC - Igreja Batista do Calvário</title>
+    <meta name="description" content="Bem-vindo à nossa Igreja. Um lugar de acolhimento, fé e esperança.">
+    <!-- Favicon (Ícone em vetor SVG para máxima nitidez e sem fundo branco) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%230F2C59'/><path fill='%23D4AF37' d='M42,15 V40 H20 V56 H42 V85 H58 V56 H80 V40 H58 V15 Z'/></svg>">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Estilos Customizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho (Header / Nav) -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#inicio" class="logo brand-logo">
+                <div class="logo-cropper">
+                    <img src="img/logo_ibc.png" alt="Cruz IBC" class="enhanced-logo-cropped">
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">IBC</span>
+                    <span class="brand-subtitle">Igreja Batista do Calvário</span>
+                </div>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#palavra">Blog e Reflexões</a></li>
+                    <li><a href="#cultos">Cultos</a></li>
+                    <li><a href="#mensagens">Pregações</a></li>
+                    <li><a href="#agenda">Agenda e Avisos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="#contato" class="btn-primary" onclick="selectTab('oracao')">Pedir Oração</a>
+            <div class="mobile-menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero (Boas-Vindas) -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo à Sua Casa de Fé</h1>
+            <p class="subtitle">Nosso compromisso com a Palavra de Deus e com o Deus da Palavra.</p>
+            <div class="hero-buttons">
+                <a href="#cultos" class="btn-primary">Conheça nossos cultos</a>
+                <a href="#palavra" class="btn-secondary">Ler Mensagem da Semana</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Palavra do Pastor (Blog / Reflexões) -->
+    <section id="palavra" class="palavra-pastor section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Palavra do Pastor</h2>
+            
+            <!-- Card Principal em Destaque -->
+            <div class="featured-card">
+                <div class="featured-image"></div>
+                <div class="featured-content">
+                    <span class="category-tag">Mensagem da Semana</span>
+                    <h3>Três razões para sorrir, mesmo quando os dias nos querem fazer chorar</h3>
+                    <p class="meta-data"><i class="fa-regular fa-calendar"></i> 20 Jul 2026 | <i class="fa-solid fa-user"></i> Pastor</p>
+                    <div class="excerpt">
+                        <p><strong>1. Deus continua no controle. (Salmo 34.1-4)</strong> Nem tudo acontece como planejamos, mas nada escapa às mãos do Senhor. A paz não nasce da ausência de problemas...</p>
+                    </div>
+                    <button class="btn-primary" onclick="openModal('msgModal')">Ler Artigo Completo</button>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Seção: Testemunhos (Histórias de Fé) -->
+    <section id="testemunhos" class="testemunhos section-padding" style="display: none;">
+        <div class="container">
+            <h2 class="section-title">Histórias de Fé</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Através da oração conjunta, minha família foi restaurada e hoje servimos juntos ao Senhor. Encontrei aqui a paz que procurava."</p>
+                    <div class="author-info">
+                        <div class="author-img"></div>
+                        <span>Maria Silva</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Encontrei nesta igreja um verdadeiro lar. O amor de Cristo é evidente em cada ministério, me acolhendo em momentos difíceis."</p>
+                    <div class="author-info">
+                        <div class="author-img"></div>
+                        <span>João Pedro</span>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn mt-4">
+                <button class="btn-primary" onclick="openModal('testemunhoModal')">Enviar meu Testemunho</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Blog da Igreja -->
+    <section id="blog" class="blog section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Nosso Blog</h2>
+            <div class="recent-articles">
+                <div class="article-card">
+                    <div class="article-img" style="background-image: url('https://images.unsplash.com/photo-1529070538774-1843cb1665e8?auto=format&fit=crop&q=80&w=400');"></div>
+                    <div class="article-info">
+                        <span class="category-tag">Comunidade</span>
+                        <h4>O impacto da igreja na comunidade local</h4>
+                        <p class="read-time"><i class="fa-regular fa-clock"></i> 6 min de leitura</p>
+                    </div>
+                </div>
+                <div class="article-card">
+                    <div class="article-img" style="background-image: url('https://images.unsplash.com/photo-1444858291040-58f756a3bdd6?auto=format&fit=crop&q=80&w=400');"></div>
+                    <div class="article-info">
+                        <span class="category-tag">Jovens</span>
+                        <h4>Desafios da juventude cristã hoje</h4>
+                        <p class="read-time"><i class="fa-regular fa-clock"></i> 4 min de leitura</p>
+                    </div>
+                </div>
+                <div class="article-card">
+                    <div class="article-img" style="background-image: url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&q=80&w=400');"></div>
+                    <div class="article-info">
+                        <span class="category-tag">Missões</span>
+                        <h4>Relato da última viagem missionária</h4>
+                        <p class="read-time"><i class="fa-regular fa-clock"></i> 7 min de leitura</p>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn mt-4">
+                <button class="btn-secondary">Ver todos os artigos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Galeria de Fotos (Carrossel Infinito) -->
+    <section id="fotos" class="galeria section-padding overflow-hidden">
+        <div class="container">
+            <h2 class="section-title">Galeria de Fotos</h2>
+        </div>
+        <div class="gallery-slider">
+            <div class="gallery-track">
+                <!-- Fotos originais (Adicione suas fotos aqui) -->
+                <img src="https://images.unsplash.com/photo-1438032005730-c779502df39b?auto=format&fit=crop&q=80&w=400" alt="Foto 1" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=400" alt="Foto 2" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1543714529-1eeef7f0dc38?auto=format&fit=crop&q=80&w=400" alt="Foto 3" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&q=80&w=400" alt="Foto 4" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead27c8?auto=format&fit=crop&q=80&w=400" alt="Foto 5" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80&w=400" alt="Foto 6" class="gallery-img">
+                
+                <!-- Fotos duplicadas para efeito infinito perfeito -->
+                <img src="https://images.unsplash.com/photo-1438032005730-c779502df39b?auto=format&fit=crop&q=80&w=400" alt="Foto 1" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=400" alt="Foto 2" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1543714529-1eeef7f0dc38?auto=format&fit=crop&q=80&w=400" alt="Foto 3" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&q=80&w=400" alt="Foto 4" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead27c8?auto=format&fit=crop&q=80&w=400" alt="Foto 5" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80&w=400" alt="Foto 6" class="gallery-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Horários dos Cultos -->
+    <section id="cultos" class="cultos section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Horários dos Cultos</h2>
+            <div class="cultos-grid">
+                <div class="culto-card">
+                    <i class="fa-solid fa-sun culto-icon"></i>
+                    <h3>Domingo</h3>
+                    <p>19h00</p>
+                    <span class="culto-desc">Culto da Família</span>
+                </div>
+                <div class="culto-card">
+                    <i class="fa-solid fa-book-bible culto-icon"></i>
+                    <h3>Quarta-feira</h3>
+                    <p>19h30</p>
+                    <span class="culto-desc">Culto de Ensino</span>
+                </div>
+                <div class="culto-card">
+                    <i class="fa-solid fa-hands-praying culto-icon"></i>
+                    <h3>Sexta-feira</h3>
+                    <p>20h00</p>
+                    <span class="culto-desc">Reunião de Oração e Libertação</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Pregações e Devocionais (Media) -->
+    <section id="mensagens" class="mensagens section-padding">
+        <div class="container">
+            <h2 class="section-title">Pregações e Devocionais</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-muted);">Assista aos nossos últimos cultos e devocionais.</p>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=600');">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Pregação: A Graça que Transforma</h3>
+                        <p>Culto da Família - 02/08/2026</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background-image: url('https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&q=80&w=600');">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Devocional: Manhã com Deus</h3>
+                        <p>Série Salmos - 31/07/2026</p>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn mt-4">
+                <a href="#" class="btn-primary"><i class="fa-brands fa-youtube"></i> Acessar nosso Canal</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Agenda da IBC -->
+    <section id="agenda" class="agenda section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Agenda da IBC</h2>
+            <div class="agenda-list">
+                <div class="agenda-item">
+                    <div class="agenda-date">
+                        <span class="day">15</span>
+                        <span class="month">Ago</span>
+                    </div>
+                    <div class="agenda-info">
+                        <h3>Encontro de Jovens</h3>
+                        <p><i class="fa-regular fa-clock"></i> 19h30 | <i class="fa-solid fa-location-dot"></i> Templo Principal</p>
+                    </div>
+                </div>
+                <div class="agenda-item">
+                    <div class="agenda-date">
+                        <span class="day">20</span>
+                        <span class="month">Ago</span>
+                    </div>
+                    <div class="agenda-info">
+                        <h3>Reunião de Mulheres</h3>
+                        <p><i class="fa-regular fa-clock"></i> 15h00 | <i class="fa-solid fa-location-dot"></i> Salão Social</p>
+                    </div>
+                </div>
+                <div class="agenda-item">
+                    <div class="agenda-date">
+                        <span class="day">28</span>
+                        <span class="month">Ago</span>
+                    </div>
+                    <div class="agenda-info">
+                        <h3>Mutirão Solidário</h3>
+                        <p><i class="fa-regular fa-clock"></i> 08h00 | <i class="fa-solid fa-location-dot"></i> Pátio da Igreja</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Boletins e Informativos -->
+    <section id="boletins" class="boletins section-padding">
+        <div class="container">
+            <h2 class="section-title">Informativos & Boletins</h2>
+            <p style="text-align: center; margin-bottom: 30px; color: var(--text-muted); font-size: 1.1rem;">Acompanhe os avisos semanais, escalas e devocionais em formato PDF.</p>
+            
+            <div class="boletim-filters">
+                <button class="filter-btn active" onclick="filterBoletins('todos')">Todos</button>
+                <button class="filter-btn" onclick="filterBoletins('2026')">2026</button>
+                <button class="filter-btn" onclick="filterBoletins('2025')">2025</button>
+                <button class="filter-btn" onclick="filterBoletins('especial')">Especiais</button>
+            </div>
+
+            <div class="boletim-grid" id="boletimGrid">
+                <!-- Boletim 1 -->
+                <div class="boletim-card" data-year="2026">
+                    <div class="boletim-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="boletim-info">
+                        <h3>Boletim - 19 de Abril</h3>
+                        <p>Avisos, aniversariantes e escalas.</p>
+                    </div>
+                    <a href="boletins/BOLETIM_19_ABRIL_2026.pdf" target="_blank" class="btn-download"><i class="fa-solid fa-download"></i> Baixar</a>
+                </div>
+                <!-- Boletim 2 -->
+                <div class="boletim-card" data-year="2026">
+                    <div class="boletim-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="boletim-info">
+                        <h3>Boletim - 15 de Março</h3>
+                        <p>Mensagem pastoral e cronograma.</p>
+                    </div>
+                    <a href="boletins/BOLETIM_15_MARÇO_2026.pdf" target="_blank" class="btn-download"><i class="fa-solid fa-download"></i> Baixar</a>
+                </div>
+                <!-- Boletim 3 -->
+                <div class="boletim-card" data-year="2025">
+                    <div class="boletim-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="boletim-info">
+                        <h3>Boletim - 26 de Outubro</h3>
+                        <p>Avisos da semana e aniversariantes.</p>
+                    </div>
+                    <a href="boletins/BOLETIM_26_OUTUBRO_2025.pdf" target="_blank" class="btn-download"><i class="fa-solid fa-download"></i> Baixar</a>
+                </div>
+                <!-- Boletim 4 -->
+                <div class="boletim-card" data-year="2025">
+                    <div class="boletim-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="boletim-info">
+                        <h3>Boletim - 27 de Julho</h3>
+                        <p>Avisos semanais, mensagens e escalas.</p>
+                    </div>
+                    <a href="boletins/BOLETIM_27_JULHO_2025.pdf" target="_blank" class="btn-download"><i class="fa-solid fa-download"></i> Baixar</a>
+                </div>
+                <!-- Boletim 5 -->
+                <div class="boletim-card" data-year="especial">
+                    <div class="boletim-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="boletim-info">
+                        <h3>Boletim Santa Ceia</h3>
+                        <p>Edição especial da Santa Ceia do Senhor.</p>
+                    </div>
+                    <a href="boletins/BOLETIM SANTA CEIA.pdf" target="_blank" class="btn-download"><i class="fa-solid fa-download"></i> Baixar</a>
+                </div>
+                <!-- Boletim 6 -->
+                <div class="boletim-card" data-year="especial">
+                    <div class="boletim-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="boletim-info">
+                        <h3>Assembleia Geral</h3>
+                        <p>Informativo sobre a Assembleia Administrativa.</p>
+                    </div>
+                    <a href="boletins/BOLETIM ASSEMBLEIA GERAL.pdf" target="_blank" class="btn-download"><i class="fa-solid fa-download"></i> Baixar</a>
+                </div>
+                <!-- Boletim 7 -->
+                <div class="boletim-card" data-year="especial">
+                    <div class="boletim-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="boletim-info">
+                        <h3>Boletim Ano Novo</h3>
+                        <p>Celebração de fim de ano e perspectivas.</p>
+                    </div>
+                    <a href="boletins/BOLETIM ANO NOVO .pdf" target="_blank" class="btn-download"><i class="fa-solid fa-download"></i> Baixar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Conteúdos Recomendados -->
+    <section id="recomendados" class="recomendados section-padding">
+        <div class="container">
+            <h2 class="section-title">Conteúdos Recomendados</h2>
+            <div class="recomendados-grid">
+                <div class="rec-card">
+                    <i class="fa-solid fa-book rec-icon"></i>
+                    <h3>Livro: O Peregrino</h3>
+                    <p>Um clássico da literatura cristã sobre a jornada de fé.</p>
+                </div>
+                <div class="rec-card">
+                    <i class="fa-solid fa-headphones rec-icon"></i>
+                    <h3>Podcast: Bibotalk</h3>
+                    <p>Teologia em áudio de forma acessível e profunda.</p>
+                </div>
+                <div class="rec-card">
+                    <i class="fa-solid fa-film rec-icon"></i>
+                    <h3>Filme: Quarto de Guerra</h3>
+                    <p>Uma história inspiradora sobre o poder da oração.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Diretoria / Liderança -->
+    <section id="lideranca" class="lideranca section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Nossa Liderança</h2>
+            <div class="diretoria-grid">
+                <div class="lider-card">
+                    <i class="fa-solid fa-user-tie lider-icon"></i>
+                    <h3>Presidente</h3>
+                    <p>Pr. [Nome do Pastor]</p>
+                </div>
+                <div class="lider-card">
+                    <i class="fa-solid fa-user lider-icon"></i>
+                    <h3>Vice-Presidente</h3>
+                    <p>[Nome do Vice]</p>
+                </div>
+                <div class="lider-card">
+                    <i class="fa-solid fa-user-pen lider-icon"></i>
+                    <h3>Secretário(a)</h3>
+                    <p>[Nome do Secretário]</p>
+                </div>
+                <div class="lider-card">
+                    <i class="fa-solid fa-sack-dollar lider-icon"></i>
+                    <h3>Tesoureiro(a)</h3>
+                    <p>[Nome do Tesoureiro]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Aba de Contato & Gabinete Pastoral -->
+    <section id="contato" class="contato section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Coluna 1 (Informações & Redes) -->
+                <div class="contact-info">
+                    <h2>Entre em Contato</h2>
+                    <p>Estamos aqui para acolher você. Venha nos visitar ou mande uma mensagem.</p>
+                    
+                    <ul class="info-list">
+                        <li><i class="fa-solid fa-location-dot"></i> <span>Rua Conceição de Monte Alegre, 1440 / Rua José Victor da Silva, 21.<br>Paraguaçu Paulista/SP<br><a href="https://maps.app.goo.gl/vocE5U3kaKFk5BPLA" target="_blank" style="color:var(--secondary-color); font-size:0.9rem; font-weight:600;">Ver no Mapa</a></span></li>
+                        <li><i class="fa-solid fa-phone"></i> <span>Contato Pastoral:<br>(18) 99639-2483</span></li>
+                        <li><i class="fa-solid fa-clock"></i> <span><strong>Atendimento Pastoral:</strong><br>Com agendamento prévio</span></li>
+                    </ul>
+
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Coluna 2 (Formulário Duplo/Abas) -->
+                <div class="contact-forms">
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="openTab(event, 'mensagem')">Fale Conosco</button>
+                        <button class="tab-btn" onclick="openTab(event, 'oracao')">Pedido de Oração</button>
+                    </div>
+
+                    <!-- Aba 1: Fale Conosco / Mensagem -->
+                    <div id="mensagem" class="tab-content" style="display: block;">
+                        <form id="formContato">
+                            <div class="form-group">
+                                <label for="nomeMsg">Nome</label>
+                                <input type="text" id="nomeMsg" required>
+                            </div>
+                            <div class="form-group row">
+                                <div class="col">
+                                    <label for="emailMsg">E-mail</label>
+                                    <input type="email" id="emailMsg" required>
+                                </div>
+                                <div class="col">
+                                    <label for="telMsg">Telefone</label>
+                                    <input type="tel" id="telMsg">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="assuntoMsg">Assunto</label>
+                                <select id="assuntoMsg" required>
+                                    <option value="">Selecione...</option>
+                                    <option value="duvidas">Dúvidas</option>
+                                    <option value="visitas">Visitas</option>
+                                    <option value="agendamento">Agendamento Gabinete</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="textoMsg">Mensagem</label>
+                                <textarea id="textoMsg" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-100">Enviar Mensagem</button>
+                        </form>
+                    </div>
+
+                    <!-- Aba 2: Pedido de Oração (Confidencial) -->
+                    <div id="oracao" class="tab-content" style="display: none;">
+                        <div class="alert-confidential">
+                            <i class="fa-solid fa-lock"></i> Seu pedido será mantido em sigilo absoluto pela equipe pastoral.
+                        </div>
+                        <form id="formOracao">
+                            <div class="form-group">
+                                <label for="nomeOracao">Nome (Opcional)</label>
+                                <input type="text" id="nomeOracao">
+                            </div>
+                            <div class="form-group">
+                                <label for="whatsappOracao">WhatsApp</label>
+                                <input type="tel" id="whatsappOracao" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pedidoOracao">Seu Pedido de Oração</label>
+                                <textarea id="pedidoOracao" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-secondary w-100">Enviar Pedido de Oração</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <a href="#inicio" class="logo brand-logo" style="background-color: var(--white); padding: 12px 18px; border-radius: 12px; display: inline-flex; width: fit-content;">
+                    <div class="logo-cropper">
+                        <img src="img/logo_ibc.png" alt="Cruz IBC" class="enhanced-logo-cropped" style="mix-blend-mode: normal; filter: none;">
+                    </div>
+                    <div class="brand-text">
+                        <span class="brand-title" style="color: var(--primary-color);">IBC</span>
+                        <span class="brand-subtitle">Igreja Batista do Calvário</span>
+                    </div>
+                </a>
+                <p style="margin-top: 15px;">Levando a esperança e a palavra de salvação para todos os lares e corações.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#palavra">Mensagens do Pastor</a></li>
+                    <li><a href="#cultos">Horários dos Cultos</a></li>
+                    <li><a href="#contato">Contato e Gabinete</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Igreja Batista do Calvário. Todos os direitos reservados.</p>
+            <p class="blessing">"Que o Senhor te abençoe e te guarde; o Senhor faça resplandecer o seu rosto sobre ti." - Números 6:24-25</p>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="https://wa.me/5518996392483" class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Modal: Lightbox Galeria -->
+    <div id="lightbox" class="modal lightbox">
+        <span class="close-modal" onclick="closeModal('lightbox')">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Imagem ampliada">
+    </div>
+
+    <!-- Modal: Enviar Testemunho -->
+    <div id="testemunhoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('testemunhoModal')">&times;</span>
+            <h2>Compartilhe seu Testemunho</h2>
+            <form id="formTestemunho">
+                <div class="form-group">
+                    <label for="nomeTestemunho">Nome Completo</label>
+                    <input type="text" id="nomeTestemunho" required>
+                </div>
+                <div class="form-group">
+                    <label for="emailTestemunho">E-mail</label>
+                    <input type="email" id="emailTestemunho" required>
+                </div>
+                <div class="form-group">
+                    <label for="textoTestemunho">Sua História de Fé</label>
+                    <textarea id="textoTestemunho" rows="5" required></textarea>
+                </div>
+                <p class="small-text">Seu testemunho passará por uma avaliação da equipe pastoral antes de ser publicado em nosso mural. Obrigado por compartilhar!</p>
+                <button type="submit" class="btn-primary w-100">Enviar Testemunho</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Modal: Artigo Completo (Mensagem da Semana) -->
+    <div id="msgModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('msgModal')">&times;</span>
+            <h2>Três razões para sorrir, mesmo quando os dias nos querem fazer chorar</h2>
+            <div style="margin-top:20px; line-height: 1.8; color: var(--text-main);">
+                <p style="margin-bottom: 15px;"><strong>1. Deus continua no controle. (Salmo 34.1-4)</strong><br> Nem tudo acontece como planejamos, mas nada escapa às mãos do Senhor. A paz não nasce da ausência de problemas. O que precisamos é ter a certeza de que Aquele que governa todas as coisas continua cuidando de nós.</p>
+                <p style="margin-bottom: 15px;"><strong>2. Você chegou até aqui. (I Samuel 7.12)</strong><br> Houve dias em que parecia impossível continuar. Ainda assim, você venceu batalhas, superou dificuldades e recebeu forças que não vieram de você mesmo. Sua história é uma prova da graça de Deus.</p>
+                <p><strong>3. O sorriso é a face visível da esperança. (Romanos 15.13)</strong><br> Quem sorri nem sempre está dizendo que a caminhada é fácil. Muitas vezes, está apenas demonstrando que a esperança é maior do que a dor. O sorriso de quem confia em Deus é uma forma visível de dizer: eu ainda acredito no amanhã.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
